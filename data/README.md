@@ -15,9 +15,11 @@ This project uses publicly available geographic and statistical datasets.
 | Pedestrian Network | City of Peterborough | City Open Data Terms of Use |
 | Grocery Stores | OpenStreetMap | ODbL 1.0 |
 | Pharmacies | OpenStreetMap | ODbL 1.0 |
-| Doctors | OpenStreetMap | ODbL 1.0 |
+| Healthcare | OpenStreetMap | ODbL 1.0 |
 | Convenience Stores | OpenStreetMap | ODbL 1.0 |
-| Transit Stops and Routes | OpenStreetMap | ODbL 1.0 |
+| Community Centres | OpenStreetMap | ODbL 1.0 |
+| Libraries | OpenStreetMap | ODbL 1.0 |
+| Schools | OpenStreetMap | ODbL 1.0 |
 
 ## Attribution
 
