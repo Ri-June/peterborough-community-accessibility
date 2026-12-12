@@ -1,21 +1,23 @@
 # Data Sources and Licensing
 
-This project uses publicly available geographic and statistical datasets from the following sources:
+This project uses publicly available geographic and statistical datasets.
 
-| Dataset | Source | Licence / Terms |
+## Data Sources
+
+| Dataset | Source | Licence |
 |---|---|---|
 | Population | Statistics Canada | Statistics Canada Open Licence |
 | Dissemination Area Boundaries | Statistics Canada | Statistics Canada Open Licence |
-| City Boundary | City of Peterborough | City of Peterborough Open Data Terms of Use |
-| Parks | City of Peterborough | City of Peterborough Open Data Terms of Use |
-| Recreation | City of Peterborough | City of Peterborough Open Data Terms of Use |
-| Roads | City of Peterborough | City of Peterborough Open Data Terms of Use |
-| Pedestrian Network | City of Peterborough | City of Peterborough Open Data Terms of Use |
-| Grocery Stores | OpenStreetMap contributors | Open Database Licence (ODbL) 1.0 |
-| Pharmacies | OpenStreetMap contributors | Open Database Licence (ODbL) 1.0 |
-| Doctors | OpenStreetMap contributors | Open Database Licence (ODbL) 1.0 |
-| Convenience Stores | OpenStreetMap contributors | Open Database Licence (ODbL) 1.0 |
-| Transit Stops and Routes | OpenStreetMap contributors | Open Database Licence (ODbL) 1.0 |
+| City Boundary | City of Peterborough | City Open Data Terms of Use |
+| Parks | City of Peterborough | City Open Data Terms of Use |
+| Recreation | City of Peterborough | City Open Data Terms of Use |
+| Roads | City of Peterborough | City Open Data Terms of Use |
+| Pedestrian Network | City of Peterborough | City Open Data Terms of Use |
+| Grocery Stores | OpenStreetMap | ODbL 1.0 |
+| Pharmacies | OpenStreetMap | ODbL 1.0 |
+| Doctors | OpenStreetMap | ODbL 1.0 |
+| Convenience Stores | OpenStreetMap | ODbL 1.0 |
+| Transit Stops and Routes | OpenStreetMap | ODbL 1.0 |
 
 ## Attribution
 
@@ -23,11 +25,10 @@ OpenStreetMap data © OpenStreetMap contributors, available under the Open Datab
 
 Statistics Canada data is used under the Statistics Canada Open Licence.
 
-City of Peterborough datasets is used under the City's Open Data Terms of Use.
+City of Peterborough datasets are subject to the City's Open Data Terms of Use.
 
-## Sources
+## Source Links
 
 - [City of Peterborough Open Data](https://data-ptbo.opendata.arcgis.com/)
-- [City of Peterborough Open Data Terms of Use](https://www.peterborough.ca/council-city-hall/open-data/)
 - [Statistics Canada Open Licence](https://www.statcan.gc.ca/en/terms-conditions/open-licence)
 - [OpenStreetMap Copyright and Licence](https://www.openstreetmap.org/copyright)
